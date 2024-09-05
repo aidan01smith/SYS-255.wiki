@@ -64,7 +64,19 @@ For the wizard, enter:
 1. hostname: fw1-yourhostname
 2. domain: yourname.local
 3. primary DNS: 8.8.8.8
-4. 
+4. secondary DNS: 1.1.1.1
+5. on the Configure WAN Interface, uncheck the "Block private networks from entering via WAN" box at the bottom of the screen.
+6. Set a root password.
+
+then select "Finish"
+
+Everything should work after this. I recommend restarting everything with these configs for everything to have a fresh connect. 
+
+
+# Problems I Had With This Lab
+
+The biggest problem that I had with this lab was not paying attention to the fact that I had my own IP assigned to me for my WAN. I couldn't connect my boxes to the network for a day, but I eventually actually looked in Canvas and figured out what I was doing wrong. Other than this, I really didn't run into any bumps, things were just slow (and so am I).
+
  
 
 
