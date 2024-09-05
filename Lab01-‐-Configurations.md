@@ -1,6 +1,8 @@
 Setting Up The Boxes
 -
 
-This lab was a lot for me and I messed up a lot, but I figured everything out and actually got it because of a dumb error, so here are all the steps I took to complete this lab:
+I messed up a lot, but I figured everything out and actually got it because of a dumb error, so here are all the steps I took to complete this lab:
 
-All the resources that I needed to complete this lab were in Vcenter which contained the VMs needed as well as the configuration menus.
+We will be using a Windows box - wks01 as well as a Pfsense box - fw01
+
+All the resources that I needed to complete this lab were in Vcenter which contained the VMs needed as well as the configuration menus. In the settings menu (accessed through clicking the actions link close to the top right part of the screen), we must cable the boxes together in order to achieve an internet connection in both of them. To do this, simply add a network adapter to fw01 by using the "add new device" button in the Virtual Hardware settings menu, and set the second network adapter to the student specific LAN (keep WAN as the first network adapter). After that, change the network adapter for wks01 to the same LAN that is used for the second one in fw01. This should cable everything together 
