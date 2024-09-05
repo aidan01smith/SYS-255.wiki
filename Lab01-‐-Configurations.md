@@ -34,16 +34,37 @@ We must set the LAN IP (MAKE SURE YOU HAVE THE CORRECT LAN IP - THIS STEP MADE M
 wks01 Config
 -
 
-Enter your Windows box and navigate to "This PC" in file explorer. Right-click on it and select properties. Click on Change settings, then the menu link labeled "Change..." to rename the computer. Rename the system to whatever is appropriate. After this, make an admin account. 
+Enter your Windows box and navigate to "**This PC**" in file explorer. Right-click on it and select **properties**. Click on **Change settings**, then the menu link labeled "**Change...**" to rename the computer. Rename the system to whatever is appropriate. After this, make an admin account. 
 
-To do this, you can use the run function in Windows by inputting <Windows-key> + <R> and from there, type in "lusrmgr.msc". From there, double click the Users folder, then right-click on an empty space in the menu and select "New User". Type in your username, full name, a possible description, and a password. Make sure to uncheck the top box labeled "User must change password at next logon" and select "Password never expires". After that, click create.
+To do this, you can use the **run **function in Windows by inputting ```Windows-key + R``` and from there, type in "**lusrmgr.msc**". 
 
-Now you are going to add you user to the administrator group by selecting the user, going to the "Member Of" menu, and selecting "Add...". Then, in the "Enter the object names to select (examples):" input box, type in the name that is displayed in "From this location" \Administrators (example: <WKS01-BOB\Administrators>). Log out and back in to confirm that this worked. 
+Double click the Users folder, then right-click on an empty space in the menu and select "New User". Type in your username, full name, a possible description, and a password. Make sure to uncheck the top box labeled "User must change password at next logon" and select "Password never expires". After that, click **Create**.
+
+Now you are going to add you user to the administrator group by selecting the user, going to the "**Member Of**" menu, and selecting "**Add...**". Then, in the "Enter the object names to select (examples):" input box, type in the name that is displayed in "From this location" \Administrators (example: <WKS01-BOB\Administrators>). Log out and back in to confirm that this worked. 
 
 wks01 IP Config
 -
 
+Navigate to the menu to change your IP in Windows (it is very weird and dumb how this is hidden).
 
+1. Go to settings
+2. Select **Network and Internet** then **Ethernet**
+3. Select **Change adapter options**
+4. Right-click **Ethernet0** (or whichever network option you're using) and select **properties**
+5. Click on **Internet Protocol Version 4** and select **properties** again
+6. Now you can change your IP, subnet mask, and default gateway
+
+
+# Pfsense GUI Configuration
+
+Go to browser and enter the LAN IP in the search bar - This should bring you to the pfsense config GUI. enter the default admin login and go through the set up wizard. 
+
+For the wizard, enter:
+
+1. hostname: fw1-yourhostname
+2. domain: yourname.local
+3. primary DNS: 8.8.8.8
+4. 
  
 
 
