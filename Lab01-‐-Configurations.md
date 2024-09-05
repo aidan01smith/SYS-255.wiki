@@ -13,11 +13,13 @@ Configuring the Boxes
 Power on the VMs and enter fw01 as we are going to configure it first. Login using the default passwords that are assigned (or reset the passwords) and navigate to the basic functions screen. Assign the interfaces first, so press 1 and hit enter to perform that action. Do not configure a VLAN, assign the WAN to em0 and the LAN to em1 by following the on screen prompts. 
 
 
-1: WAN Configuration
+1: __WAN Configuration__
+
 After this, we must set an interface IP address. Enter 2 for the "Set Interface(s) IP address" function. Enter 1 to pick the WAN interface. All we want to configure is the IPv4 address, so do not say yes to DHCP, IPv6, or reverting back to HTTP (we want to stay on https). You are using a 24 bit subnet mask and for the WAN, we must set an upstream gateway which is assigned to us. 
 
 
-2: LAN Configuration
+2: __LAN Configuration__
+
 We must set the LAN IP (MAKE SURE YOU HAVE THE CORRECT LAN IP - THIS STEP MADE ME HAVE TO RESTART THIS LAB THREE TIMES)
 
 
