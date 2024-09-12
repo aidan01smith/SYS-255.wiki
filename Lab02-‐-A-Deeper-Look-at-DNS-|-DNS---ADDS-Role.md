@@ -9,10 +9,29 @@ First thing we have to do is to get the AD on the LAN. We then must change our I
 Accessing Server Manager
 -
 
-Server Manager should already be an application in your computer's library. Open it and navigate to **Manage** in the top-right corner of the window. Click on **Add Roles and Features**. Click through the default settings 
+Server Manager should already be an application in your computer's library. Open it and navigate to **Manage** in the top-right corner of the window. Click on **Add Roles and Features**. Click through the default settings until you reach the menu to add **Active Directory Domain Services**. Add that feature, and then finish the install process. 
 
+After the install finishes, there should be an option for post deployment configuration which we should complete, so click on it. Make sure you select **Add a new forest** and have the root domain name be ```yourname.local``` and make a password. After this, click through the default settings and at the end select the "Restart..." on the last page of the wizard before install. Then hit install.
 
-Probably the most tedious part of this lab is just waiting for the AD to wait for the installation process to finish every time a task is completed. 
+_Probably the most tedious part of this lab is just waiting for the AD to wait for the installation process to finish every time a task is completed._ 
+
+After the restart process, you should have access to YOURNAME\Administrator, to which you can login with the previously made credentials. 
+
+DNS Manager
+-
+
+Now we get to configure the actual communications between the boxes in our network. Open up server manager and wait for the tools to load in. Next, navigate to the "tools" menu and click on DNS. This will let you have access to the DNS manager.
+
+ In he forward lookup zone, right click the folder, and then select **New Host (A or AAAA)** and create a pointer towards fw01. DO this by making ```fw01-yourname``` the name of the Host, and input the IP Address as the default gateway. Select the box to update the pointer and hit ok. THIS WILL GIVE YOU AN ERROR MESSAGE, which you should ignore and hit ok, and exit the window. 
+
+Create a reverse lookup zone by right clicking the aptly named folder and select **New Zone**. After which, click through the default settings until you need to input a network ID, in which you put in the network ID of your network. 
+
+After this, go back to the forward lookup zone folder, find your profiles and update the PRT record by selecting the profiles, unchecking the PTR record box, hit apply, re-select the box, and hit apply again (do this for both ad01 and fw01 profiles). 
+
+Exit DNS Manager.
+
+Adding User Profiles in Windows
+-
 
 
 
