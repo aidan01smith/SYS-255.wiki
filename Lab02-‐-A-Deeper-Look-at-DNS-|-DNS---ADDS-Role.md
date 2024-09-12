@@ -9,7 +9,7 @@ First thing we have to do is to get the AD on the LAN. We then must change our I
 Accessing Server Manager
 -
 
-Server Manager should already be an application in your computer's library. Open it and navigate to **Manage** in the top-right corner of the window. Click on **Add Roles and Features**.
+Server Manager should already be an application in your computer's library. Open it and navigate to **Manage** in the top-right corner of the window. Click on **Add Roles and Features**. Click through the default settings 
 
 
 Probably the most tedious part of this lab is just waiting for the AD to wait for the installation process to finish every time a task is completed. 
