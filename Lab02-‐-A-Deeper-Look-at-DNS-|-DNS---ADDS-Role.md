@@ -33,6 +33,10 @@ Exit DNS Manager.
 Adding User Profiles in Windows
 -
 
+Navigate to the AD DS menu in server manager, right-click your profile, and select **Active Directory Users and Computers**. Navigate to the **Users** folder and make a new user. Create an admin account with the full name being "yourname-adm" and the logon name being "your.name-admin" (remmeber the password you set up for this account as this is the domain admin account). Add this account to the "Domain Admins" group. Create another profile for a regular user with your name but this time, you don't add it to any group.
+
+# Preparing the WKS01 Box
+
 
 
 # Problems I Had With This Lab
