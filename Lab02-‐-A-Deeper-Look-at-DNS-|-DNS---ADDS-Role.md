@@ -37,6 +37,9 @@ Navigate to the AD DS menu in server manager, right-click your profile, and sele
 
 # Preparing the WKS01 Box
 
+Once in the wks01 box, change the DNS IP to the IP of your ad01 box. Navigate to the computer renaming menu, and add the box to "yourname" domain to which you must input the domain admin profile in the window that pops up after you add the workstation to the domain. The computer will be a part of the domain now.
+
+After this, you can login to the workstation box using the credentials created in the ad01 box using the @yourname domain in the login screen YAAAAAY!!!!!!!!
 
 
 # Problems I Had With This Lab
