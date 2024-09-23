@@ -30,7 +30,7 @@ To verify the existence of the user:
 
 # Configuring DHCP On AD and WKS01
 
-Log into the wks01 box in the domain admin profile to edit the A and PTR records for dhcp01. This should be pretty simple as we did it in the last lab [[
+Log into the wks01 box in the domain admin profile to edit the A and PTR records for dhcp01. This should be pretty simple as we did it in the last lab [[Lab02 ‐ A Deeper Look at DNS | DNS ADDS Role]]
 
 # Problems I Had With This Lab
 
