@@ -28,9 +28,20 @@ To verify the existence of the user:
 
 ```id username```
 
-# Configuring DHCP On AD and WKS01
+# Remote Access From AD01
 
-Log into the wks01 box in the domain admin profile to edit the A and PTR records for dhcp01. This should be pretty simple as we did it in the last lab [[Lab02 ‐ A Deeper Look at DNS | DNS ADDS Role]]
+make sure you can ping the dhcp box from your AD through powershell. Next, we are going to ssh into the box using powershell by using the command:
+
+```ssh firstname@dhcp01-firstname```
+
+navigate to the parent directory (/) and use ```ls -l``` to figure out file permissions. Next, we are going to install "tree" using the **yum** package manager in centos. 
+
+```sudo yum install -y tree```
+
+
+And finally, show the groups of the users by using ```groups```. After this, you can exit ssh by literally typing exit or you can **poweroff** everything.
+
+
 
 # Problems I Had With This Lab
 
