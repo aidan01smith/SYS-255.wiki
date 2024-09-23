@@ -8,6 +8,10 @@ _as a reminder, you can also use the application Putty on a windows machine for 
 
 # Installing And Configuring DHCP Services
 
+
+Installing
+-
+
 Now, we have to install the dhcp services by using the command:
 
 `sudo yum install dhcp` 
@@ -21,4 +25,17 @@ This package doesn't have everything we need for our dhcp to work and we will ne
 `sudo yum install dhcp-server`
 
 
+Configuring 
+-
+
+Elevate your privileges using `sudo -i` so we can edit the config files easier. Make and edit the config file by entering
+
+`vi /etc/dhcp/dhcp.conf`
+
+and be sure to enter in the following:
+
+![image](https://github.com/user-attachments/assets/4194ead2-9ef9-4877-9659-e40f44d55683)
+
+
+- _note that the domain name will be the one you made before and NOT hermione.local_
 
