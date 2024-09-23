@@ -1,1 +1,4 @@
-me when the is dhcp good career and/or backshots blease
+THIS LAB WAS WEIRD BUT OK!!!
+
+# Setting Up DHCP For Its Use Case
+
