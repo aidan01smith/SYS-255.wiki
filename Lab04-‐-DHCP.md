@@ -39,3 +39,9 @@ and be sure to enter in the following:
 
 - _note that the domain name will be the one you made before and NOT hermione.local_
 
+
+This is the most annoying part because there isn't an explanation as to why this happens, but the actual dhcpd.service file is going to be located in `/lib/systemd/system` as opposed to the actual dhcp directory `/etc/dhcp`
+
+You NEED to move and/or copy these dhcpd.service files over to the dhcp `/etc/` directory by doing:
+
+`cp /lib/systemd/system/dhcpd.service /etc/dhcp && cp /lib/systemd/system/dhcpd6.service /etc/dhcp`
