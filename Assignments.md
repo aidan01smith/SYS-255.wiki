@@ -1,1 +1,2 @@
-[[Week 4 Assignment ‐ Securing SSH]]
+- [[Week 4 Assignment ‐ Securing SSH]]
+- [[Week 4 Assignment ‐ Linux File Permissions]]
