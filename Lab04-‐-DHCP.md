@@ -45,3 +45,12 @@ This is the most annoying part because there isn't an explanation as to why this
 You NEED to move and/or copy these dhcpd.service files over to the dhcp `/etc/` directory by doing:
 
 `cp /lib/systemd/system/dhcpd.service /etc/dhcp && cp /lib/systemd/system/dhcpd6.service /etc/dhcp`
+
+After you make sure your service file is in the right directory, then you can start the dhcpd service.
+
+`systemctl start dhcpd`
+
+and make sure that everything is running smoothly
+
+`systemctl status dhcpd`
+
