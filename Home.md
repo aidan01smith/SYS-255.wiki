@@ -1,4 +1,5 @@
 Welcome to the SYS-255-WIKI wiki!
 
 
-![image](https://github.com/user-attachments/assets/858d7a27-a7f8-414f-b012-6dd3a709d70d)
+![funny-cat-eating-chips](https://github.com/user-attachments/assets/c6197914-38f5-4989-a0a1-76b66f619419)
+
