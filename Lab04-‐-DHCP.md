@@ -71,4 +71,19 @@ We will need to add the ports associated with dhcp as well in order to make the 
 ![image](https://github.com/user-attachments/assets/c7100f4a-b429-49be-9c1c-1e76735e0ad1)
 
 
+Once you are done with these configurations, you can exit the dhcp box (leave it turned on tho) and swap over to WKS01 to get it onto dhcp.
 
+# Making The Workstations Connect Via DHCP
+
+As a privileged user, you will now re-configure networking on WKS01 to use dynamic addressing rather than static addresses.
+
+
+![image](https://github.com/user-attachments/assets/787c1413-f12a-4b70-abbf-b4206d157228)
+
+
+And after this, everything should be configured and ready to go with DHCP!
+
+
+# Problems I Had With This Lab
+
+I didn't really face any problems with this lab other than moving the dhcpd.service file over to the directory that runs the file for dhcpd. It is instructed to do so previously in this lab journal, so if I read what I wrote, it should be all ok.
