@@ -54,3 +54,21 @@ and make sure that everything is running smoothly
 
 `systemctl status dhcpd`
 
+We will need to start dhcpd on boot as well which just means we have to input the line
+
+`systemctl enable dhcpd` (this will make it run as soon as the box is turned on which will let us connect our workstation to the internet automatically)
+
+# Configuring The Firewall
+
+The default configuration on Rocky is to enable the firewall and allow both ICMP and SSH requests in.  The DHCP server will not work until we enable the firewall.  We will be using firewalld and the firewall-cmd utility to make this happen.
+
+We can use the `firewall-cmd --list-all` command to see the current services running on it.
+
+![image](https://github.com/user-attachments/assets/1caa8548-ee4a-47dd-ad89-0b73156e2462)
+
+We will need to add the ports associated with dhcp as well in order to make the process as streamlined as possible.
+
+![image](https://github.com/user-attachments/assets/c7100f4a-b429-49be-9c1c-1e76735e0ad1)
+
+
+
