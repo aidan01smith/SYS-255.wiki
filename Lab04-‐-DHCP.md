@@ -30,7 +30,7 @@ Configuring
 
 Elevate your privileges using `sudo -i` so we can edit the config files easier. Make and edit the config file by entering
 
-`vi /etc/dhcp/dhcp.conf`
+`vi /etc/dhcp/dhcpd.conf`
 
 and be sure to enter in the following:
 
