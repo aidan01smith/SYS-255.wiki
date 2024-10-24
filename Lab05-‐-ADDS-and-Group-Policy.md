@@ -61,3 +61,29 @@ Using Group Policy Management
 1. Open Group Policy Management:
 
     - Go to Start > Administrative Tools > Group Policy Management.
+
+2. Create a User-Level Group Policy:
+
+    - Right-click SYS255 in Group Policy Management, and create a new Group Policy Object (GPO) called sys255-desktop.
+
+    - Right-click on sys255-desktop and choose Edit.
+
+3. Set the Security Filter:
+
+    - By default, the GPO applies to all authenticated users. Modify this:
+        - Add custom-desktop to the Security Filtering section.
+        - Remove Authenticated Users.
+        - Add Domain Computers as a security filter.
+        - Go to the Delegation tab, click Advanced, and deny Apply Group Policy for Domain Computers.
+
+4. Edit the Group Policy - User Configuration:
+
+    - Navigate to User Configuration > Administrative Templates > Desktop.
+    - Find Remove Recycle Bin Icon from Desktop, right-click and select Edit.
+    - Set the policy to Enabled and apply.
+
+5. Verify:
+
+    - Apply the policy and close the Group Policy editor.
+    - Log into WKS01 as Alice and confirm the desktop no longer shows the Recycle Bin icon.
+    - Run gpresult /r to confirm the policy was applied.
