@@ -87,3 +87,27 @@ Using Group Policy Management
     - Apply the policy and close the Group Policy editor.
     - Log into WKS01 as Alice and confirm the desktop no longer shows the Recycle Bin icon.
     - Run gpresult /r to confirm the policy was applied.
+
+
+# More GPO Configuration
+
+1. Create a Computer-Level GPO:
+
+    - In Group Policy Management, right-click SYS255\Computers and create a new GPO called DisableLastLogin.
+
+2. Set the Security Filter:
+
+    - As with the user policy, modify the security filter to include Domain Computers, and remove Authenticated Users.
+
+3. Edit the GPO - Computer Configuration:
+
+    - Navigate to Computer Configuration > Administrative Templates > System > Logon.
+    - Find the Do Not Display Last User Name setting, right-click, and choose Edit.
+    - Set the policy to Enabled.
+
+4. Apply and Verify the GPO:
+
+    - Run gpupdate /force on WKS01 to apply the policy.
+    - Run gpresult /scope computer /r to confirm that the policy was applied.
+    - Sign out of WKS01 and verify that the last logged-in user is no longer displayed.
+
