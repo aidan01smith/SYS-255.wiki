@@ -27,3 +27,10 @@ After joining the domain, you can login as the "-adm" user by hitting ESC and si
 
 We want to see the configure the server in the active directory box so it is properly in the domain. THIS IS REALLY IMPORTANT!!!
 
+Implementing and Using RSAT in AD
+-
+
+According to the lab: On AD02, within the Remote Server Administration Tools (RSAT) Feature adds File Service Tools and File Server Resource Manager Tools. 
+
+We will be adding the feature using the "Add Roles and Features" Wizard located in the *Manage* menu in Windows Server Manger.
+
