@@ -6,13 +6,13 @@ For this lab, we are going to set up a new machine: FS01-aidan (that is my name)
 
 Configure Hostname and IP Address:
 
-    - Open the command prompt on FS01 and use sconfig to set up your server.
-    - Choose Option 1 to change the Domain to the one you configured (mine would be aidan.local)
-    - Hostname: Set to FS01-firstname using Option 2 in sconfig.
-    - IP Address:
-        - Choose Option 8 in sconfig to configure network settings.
-        - Set a static IP: 10.0.5.8 (ensure it matches your network configuration).
-        - Assign appropriate gateway and DNS server addresses.
+- Open the command prompt on FS01 and use sconfig to set up your server.
+- Choose Option 1 to change the Domain to the one you configured (mine would be aidan.local)
+- Hostname: Set to FS01-firstname using Option 2 in sconfig.
+- IP Address:
+    - Choose Option 8 in sconfig to configure network settings.
+    - Set a static IP: 10.0.5.8 (ensure it matches your network configuration).
+    - Assign appropriate gateway and DNS server addresses.
 
 ![image](https://github.com/user-attachments/assets/b5951ea2-9c3a-459e-990b-7c3a712993e1)
 
